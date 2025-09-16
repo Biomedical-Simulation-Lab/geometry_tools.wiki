@@ -9,5 +9,18 @@ This package takes as input the segmented vessel in .stl format, create centerli
 preparing the surface   (clipping) | generating centerlines |  mapping info (creating   the parameters) |  generating the mesh | check mesh quality
 -- | -- | -- | -- | --
 
+# Installation
+
+## Dependencies
 
 
+# Execution
+## 1. Prepare surfaces
+
+## 2. Generate centerlines
+
+## 3. Map info
+
+## 4. Make the mesh
+
+## 5. Check quality
